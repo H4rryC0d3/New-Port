@@ -8,7 +8,7 @@ import About from './Component/About';
 import Contact from './Component/Contact';
 import Experience from './Component/Experience';
 import CursorTrail from './Component/CursorTrail'; // Optional custom cursor trail
-import WhatsAppFloat from './Component/Whatsappfloat';
+import WhatsAppFloat from './Component/WhatsAppFloat';
 
 function App() {
   return (
