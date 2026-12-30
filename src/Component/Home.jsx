@@ -2,6 +2,7 @@ import React, { useEffect, useState, useMemo } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import "../Component/Home.css";
 import profileImg from "../assets/AvatarMaker.png";
+import resumePdf from "../assets/Harsh_resume.pdf";
 
 const ProfessionalHome = () => {
   const [textIndex, setTextIndex] = useState(0);
@@ -30,9 +31,9 @@ const ProfessionalHome = () => {
     if (section) section.scrollIntoView({ behavior: "smooth" });
   };
 
-  const openCV = () => {
-    window.open("/assets/HARSH_RESUME.pdf", "_blank", "noopener,noreferrer");
-  };
+ const openCV = () => {
+  window.open(resumePdf, "_blank", "noopener,noreferrer");
+};
 
   return (
     <section className="professional-home" id="home">
