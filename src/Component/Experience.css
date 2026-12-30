@@ -1,0 +1,16 @@
+.experience-section { padding: 80px 8%; background: var(--snd-bg-color); }
+.experience-header { max-width: 700px; margin: 0 auto 2.5rem; text-align: center; }
+.experience-badge { display: inline-block; padding: .5rem 1.2rem; border: 2px solid var(--main-color); border-radius: 50px; color: var(--main-color); font-size: .85rem; font-weight: 600; }
+.experience-heading { margin: 1rem 0; color: var(--text-color); font-size: 3rem; line-height: 1.2; }
+.experience-heading span { color: var(--main-color); }
+.experience-subheading { color: var(--text-color); opacity: .8; font-size: 1rem; line-height: 1.6; }
+.experience-timeline { display: grid; gap: 1.5rem; max-width: 1000px; margin: 0 auto; }
+.experience-card { display: grid; grid-template-columns: 180px 1fr; gap: 1.5rem; padding: 1.5rem; background: var(--bg-color); border: 1px solid var(--light-gray); border-left: 4px solid var(--accent-color); border-radius: 14px; box-shadow: 0 6px 20px rgba(0, 0, 0, .06); }
+.experience-period { color: var(--accent-color); font-size: .9rem; font-weight: 700; line-height: 1.5; }
+.experience-card-content h3 { margin: 0 0 .3rem; color: var(--text-color); font-size: 1.35rem; }
+.experience-card-content h4 { margin: 0 0 .4rem; color: var(--main-color); font-size: 1rem; }
+.experience-location { display: block; margin-bottom: .8rem; color: var(--text-color); font-size: .85rem; opacity: .7; }
+.experience-card-content p { margin: 0 0 1rem; color: var(--text-color); font-size: .9rem; line-height: 1.6; opacity: .85; }
+.experience-technologies { display: flex; flex-wrap: wrap; gap: .5rem; }
+.experience-technologies span { padding: .3rem .7rem; border: 1px solid var(--light-gray); border-radius: 20px; color: var(--text-color); background: var(--snd-bg-color); font-size: .75rem; }
+@media (max-width: 600px) { .experience-section { padding: 60px 5%; } .experience-heading { font-size: 2.2rem; } .experience-card { grid-template-columns: 1fr; gap: .7rem; padding: 1.2rem; } .experience-period { font-size: .8rem; } }

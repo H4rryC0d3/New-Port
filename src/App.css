@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Nunito:wght@500&family=Overlock+SC&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    scroll-behavior: smooth;
+    font-family: "Nunito Sans", sans-serif;
+
+}
+
+img,
+svg,
+video {
+    max-width: 100%;
+}
+
+button,
+input,
+textarea {
+    max-width: 100%;
+}
+
+/* Default theme (light theme) */
+/* 🌞 Light Mode */
+:root{
+  --bg-color: #FAF9F6;                /* Light soft background */
+  --snd-bg-color: #FFFFFF;            /* Clean white secondary */
+  --text-color: #1C1C1C;              /* Dark readable text */
+
+  --main-color: #2C2C2C;              /* Updated from #4A90E2 to deep gray */
+  --accent-color:#295F98;            /* Replaced warm peach with soft teal */
+  --highlight-color: #C96868;         /* Soft blush pink highlight */
+
+  --lavender: #B39CD0;                /* Optional secondary accent */
+  --light-gray: #E4E4E4;              /* Utility color for muted elements */
+
+  --neon-box-shadow: 0 0 0.5rem #2C2C2C; /* Soft deep gray glow */
+ 
+}
+
+
+[data-theme='dark'] {
+  /* --bg-color: #1C1C1C;              
+  --snd-bg-color: #2c2c2c;          
+  --text-color: #F5E8D8;            
+  --main-color: #DAA520;            
+  --accent-color: #FF6F61;         
+  --highlight-color: #FF4500;      
+  --neon-box-shadow: 0 0 .5rem #FF4500; */
+
+  
+  --bg-color: #1e2420;             
+  --snd-bg-color: #2a2f2b;
+  --text-color: #e4e4e4;         
+  --main-color: #90b4a2;          
+  --accent-color: #cce3dc;         
+  --highlight-color: #f9c6c9;     
+  --neon-box-shadow: 0 0 .5rem #90b4a280;
+
+
+}
+
+
+
+
+
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden; /* Allow vertical scroll */
+  scroll-behavior: smooth;
+}
+
+
+
+
+/**********************************************************************************************************/
+
+/****************************************************************************CURSOR TRAIL*******************************************************************************************/
+.sparkle-dot {
+  position: fixed;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0.8;
+  animation: sparkle-fade 0.4s ease-out forwards;
+  z-index: 9999;
+}
+
+@keyframes sparkle-fade {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+
+
+
+/***************************************************************************BREAKPOINTS*******************************************************************************************/
+
+
+@media (max-width: 1200px){
+    html {
+        font-size: 55%;
+    }
+}
+
+@media (max-width: 768px) {
+    #menu-icon {
+        display: block; 
+        margin: auto; 
+    }
+
+    .navbar{
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 1rem 3%;
+        background: var(--bg-color);
+        border-top: .1rem solid rgba(0, 0, 0, .2);
+        box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .2);
+        display: none;
+
+    }
+
+    .navbar.active {
+        display: block;
+    }
+
+    .navbar a{
+        display: block;
+        font-size: 2rem;
+        margin: 3rem 0;
+    }
+
+    .home {
+        flex-direction: column;
+    }
+
+    
+}
+
+@media (max-width: 617px){
+    .portfolio-container{
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 450px) {
+    html {
+        font-size: 50%;
+    }
+    .contact form .input-box input {
+        width:100%;
+    }
+}
